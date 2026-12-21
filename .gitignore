@@ -1,0 +1,14 @@
+# Compiled Java class files
+bin/
+target/
+*.class
+
+# Eclipse workspace / local IDE metadata
+.metadata/
+.settings/
+.recommenders/
+*.launch
+
+# OS-specific files
+.DS_Store
+Thumbs.db
